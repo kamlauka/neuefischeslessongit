@@ -1,4 +1,2 @@
 Mein erstes Git-Projekt
 Oder nicht erstes.
-
-oder 23.
